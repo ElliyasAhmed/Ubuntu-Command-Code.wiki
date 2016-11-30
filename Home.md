@@ -5,6 +5,7 @@ Welcome to the Ubuntu-Command-Code wiki!
 **For GCC Version:** `gcc --version`
 
 **For G++ Version:** `dpkg --list | grep compiler`
+
 **For Sublime Version:** `subl --version`
 
 ## Installation Software
