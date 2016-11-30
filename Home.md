@@ -5,6 +5,7 @@ Welcome to the Ubuntu-Command-Code wiki!
 **For GCC Version:** `gcc --version`
 
 **For G++ Version:** `dpkg --list | grep compiler`
+**For Sublime Version:** `subl --version`
 
 ## Installation Software
 
@@ -28,3 +29,8 @@ To use this access, go to **Tools** -> **Build System** -> **New Build System** 
         `}`
     `]`
 `}`
+
+## Command Line to open software via terminal
+The command to start Sublime Text: `subl`
+
+
